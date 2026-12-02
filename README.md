@@ -25,7 +25,6 @@ The dataset contains features such as:
 * Location
 * Other housing attributes
 
-> (You can mention your dataset source here – Kaggle or custom dataset)
 
 ---
 
@@ -54,8 +53,7 @@ The dataset contains features such as:
 ## 🤖 Models Used
 
 * Linear Regression
-* Random Forest (if used)
-* Gradient Boosting (if used)
+* Random Forest 
 
 ---
 
@@ -105,10 +103,4 @@ This project demonstrates how machine learning can be applied to predict real es
 
 ---
 
-## 📬 Contact
 
-Feel free to connect:
-
-* GitHub: https://github.com/PunithavathiSaravanann
-
----
